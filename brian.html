@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brian Digital Services Flyer</title>
+<style>
+  :root {
+    --darkcyan: #008b8b;
+    --gray: #4f4f4f;
+    --light-gray: #f4f4f4;
+    --shadowgray: #6c7883; /* Shadow Gray */
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--light-gray);
+    margin: 0;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+
+  .flyer {
+    background: white;
+    max-width: 650px;
+    width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 4px solid var(--darkcyan);
+    padding-bottom: 20px;
+  }
+
+  .header {
+    background: var(--darkcyan);
+    color: white;
+    padding: 25px 30px;
+    text-align: center;
+    position: relative;
+  }
+
+  .logo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+  }
+
+  .logo img {
+    max-width: 80px;
+    max-height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .content {
+    padding: 30px 40px 10px 40px;
+    color: var(--gray);
+  }
+
+  .content h2 {
+    color: var(--darkcyan);
+    margin-bottom: 25px;
+    border-bottom: 3px solid var(--darkcyan);
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  .services {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+
+  .services li {
+    margin-bottom: 20px;
+    font-size: 18px;
+  }
+
+  .service-title {
+    font-weight: 600;
+    color: var(--darkcyan);
+    margin-bottom: 6px;
+  }
+
+  .service-desc {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--gray);
+  }
+
+  /* Footer with shadow gray background */
+  .contact {
+    background: var(--shadowgray);
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .contact div {
+    margin: 10px 15px;
+    min-width: 150px;
+  }
+
+  .contact h3 {
+    margin-top: 0;
+    font-size: 16px;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+  }
+
+  .contact p, .contact a {
+    margin: 6px 0;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+  }
+
+  .contact a:hover {
+    text-decoration: underline;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+  }
+
+  .social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s ease;
+  }
+
+  .social-icons a:hover {
+    color: #00ced1;
+  }
+
+  /* Print button */
+  .print-section {
+    text-align: center;
+    margin: 20px auto;
+  }
+
+  .print-btn {
+    background-color: var(--darkcyan);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .print-btn:hover {
+    background-color: #006666;
+  }
+
+  /* Responsive */
+  @media (max-width: 480px) {
+    .contact {
+      flex-direction: column;
+      align-items: center;
+    }
+    .contact div {
+      margin: 10px 0;
+      text-align: center;
+    }
+  }
+
+  /* Hide print button when printing */
+  @media print {
+    .print-section {
+      display: none;
+    }
+  }
+</style>
+
+<!-- FontAwesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+  <div>
+    <div class="flyer" role="main" aria-label="Brian Digital Services flyer">
+      <header class="header">
+        <div class="logo" aria-label="Brian Digital Services logo">
+          <img src="darkcyan.jpg" alt="Brian Digital Services Logo" />
+        </div>
+        <h1>Brian Digital Services</h1>
+      </header>
+
+      <section class="content">
+        <h2>Our Services</h2>
+        <ul class="services">
+          <li>
+            <p class="service-title">Network Management</p>
+            <p class="service-desc">Ensuring your network runs smoothly and securely for optimal business performance.</p>
+          </li>
+          <li>
+            <p class="service-title">Website Development</p>
+            <p class="service-desc">Designing and building responsive websites tailored to your brand and goals.</p>
+          </li>
+          <li>
+            <p class="service-title">Digital Marketing</p>
+            <p class="service-desc">Boosting your online presence with strategic marketing across social media and search engines.</p>
+          </li>
+          <li>
+            <p class="service-title">Other IT Services</p>
+            <p class="service-desc">Providing a range of IT solutions to support and grow your business efficiently.</p>
+          </li>
+        </ul>
+        <p>We empower you with quality digital services at affordable prices to help your business thrive.</p>
+      </section>
+
+      <section class="contact" aria-label="Contact Information">
+        <div>
+          <h3>Phone Number</h3>
+          <p><a href="tel:+255123456789">+255 613 950 508</a></p>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:info@briandigital.co.tz">info@wolfowitzbm@gmail.com</a></p>
+        </div>
+        <div>
+          <h3>Social Media</h3>
+          <div class="social-icons">
+            <a href="https://facebook.com/briandigital" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/briandigital" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com/briandigital" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com/company/briandigital" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="print-section">
+      <button class="print-btn" onclick="window.print()">Print Flyer</button>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+

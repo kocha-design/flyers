@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance Finance Company Limited</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #28a745, #ff9800);
+      color: white;
+    }
+
+    .flyer {
+      width: 148mm; /* A5 width */
+      height: 210mm; /* A5 height */
+      margin: 20px auto;
+      background: white;
+      color: black;
+      padding: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      border-radius: 10px;
+    }
+
+    .header {
+      text-align: center;
+      border-bottom: 3px solid orange;
+      padding-bottom: 10px;
+    }
+
+    .header img {
+      max-width: 80px;
+    }
+
+    .header h1 {
+      color: #28a745;
+      margin: 10px 0 5px;
+    }
+
+    .services {
+      margin-top: 20px;
+    }
+
+    .services h2 {
+      color: #ff9800;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .btn-print {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 5px;
+    }
+
+    @media print {
+      body {
+        background: none;
+      }
+      .btn-print {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="flyer">
+    <div class="header">
+      <img src="logo.jpg" alt="Logo">
+      <h1>Performance Finance Company Limited</h1>
+      <p><strong>Mbeya Soweto Block T</strong></p>
+    </div>
+
+    <div class="services">
+      <h2>Huduma Tunazotoa</h2>
+      <ul>
+        <li><strong>Mkopo wa mtu binafsi</strong></li>
+         Huu ni mkopo mahususi kwa mtu binafsi na mkopo huu anapata mtu mmoja peke yake. Na mkopo huu unazingatia mtu awe na kazi inayomwingizia kipato. Mkopo huu unaweza kutolewa kwa mwaka au chini ya hapo kulingana na hitaji la mteja. Riba ya mkopo huu ni asilimia 42% kulingana na uhitaji wa mtu husika.
+         <br>
+        <li><strong>Mkopo wa kikundi au vikundi</strong></li>
+        Huu ni mkopo ambao unatolewa kwa watu walio kwenye vikundi au kikundi na hao watu wawe watano na zaidi.
+        <br>
+        <li><strong>Mkopo wa kuendeleza maeneo ya makazi</strong></li>
+        Huu ni mkopo anaopewa mtu kwa ajili ya kuendeleza eneo au maeneo yake ya makazi.
+        <br>
+        <li><strong>Mkopo wa biashara</strong></li>
+        Huu ni mkopo anaopewa mtu kwa ajili ya kuendeleza biashara yake.
+        <br>
+        <li><strong>Mkopo wa Elimu</strong></li>
+        Huu ni mkopo anaopewa mzazi kwa ajili ya kufanikisha mtoto wake anapata elimu iliyobora pia huu mkopo anapewa mzazi pekee na mwanafunzi ambae anaajira kwa wakati husika.
+        <br>
+        <li><strong>Mkopo wa Kilimo</strong></li>
+        Huu mkopo anapewa mtu kwa ajili ya kuendeleza shughuli zake za kilimo pamoja na ufugaji.
+      </ul>
+    </div>
+
+    <div class="footer">
+      <p>Wasiliana nasi: 0753751015 au 0715332191 </p>
+      <p>&copy; 2025 Performance Finance Co. Ltd</p>
+    </div>
+  </div>
+
+  <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+</body>
+</html>
+

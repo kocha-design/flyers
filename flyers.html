@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer - Performance Finance Company Limited</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fdfdfd;
+            color: #333;
+        }
+
+        .flyer {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border: 5px solid orange;
+        }
+
+        header {
+            text-align: center;
+            background: green;
+            color: white;
+            padding: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 14px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+      
+          header img.logo {
+          max-width: 120px;
+         margin-bottom: 12px;
+          border-radius: 8px;
+          }
+
+        .loan {
+            border: 2px solid green;
+            margin: 2px 0;
+            padding: 12px;
+            border-radius: 5px;
+            background: #fff8e1;
+        }
+
+        .loan h2 {
+            color: green;
+            margin-top: 0;
+        }
+
+        .loan img {
+            width: 200px;
+            height: auto;
+            border: 5px solid orange;
+            border-radius: 15px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: orange;
+            padding: 10px;
+            font-size: 14px;
+            color: white;
+        }
+
+        /* Kitufe cha print kisionekane kwenye print */
+        .print-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 15px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+  <div class="flyer">
+    <header>
+      <img src="logo.jpg" alt="Logo ya Kampuni" class="logo" />
+      <h1>Performance Finance Company Limited</h1>
+      <p>Mbeya, Soweto Block T</p>
+      <p>Mikopo midogo na ya kati kwa maendeleo yako</p>
+    </header>
+    <!-- Mikopo -->
+    <div class="loan">
+        <img src="binafsi.jpg" alt="Mkopo wa Mtu Binafsi">
+        <h2>Mkopo wa Mtu Binafsi</h2>
+        <p>Huu ni mkopo unaotolewa kwa watu binafsi ili kusaidia mahitaji ya kibinafsi kama vile matibabu au dharura zingine. Mkopo huu huwa ni mkubwa kuanzia milioni 1 na kuendelea. Mkopo huu hutozwa riba ya 42% kulingana na muda ambao mtu ataomba.</p>
+    </div>
+
+    <div class="loan">
+        <img src="kikundi.jpg" alt="Mkopo wa Kikundi">
+        <h2>Mkopo wa Kikundi</h2>
+        <p>Mikopo hii hutolewa kwa vikundi vya watu kwa dhamana ya pamoja, kusaidia biashara ndogo na shughuli za maendeleo pia mikopo hii huwa ni midogo kuanzia laki 1 mpaka milioni 2 kwa mtu mmoja pia kikundi kinapaswa kiwe na watu wa tano na zaidi. Mkopo huu unatozwa riba ya 42% kulingana na muda wanakikundi watakao hitaji wao wenyewe.</p>
+    </div>
+
+    <div class="loan">
+        <img src="makazi.jpg" alt="Mkopo wa Maeneo ya Makazi">
+        <h2>Mkopo wa Kuendeleza na kuboresha Maeneo ya Makazi</h2>
+        <p>Mkopo huu unasaidia ujenzi au ukarabati wa nyumba na maeneo ya makazi pia wanapewa watu wanaotaka kuboresha nyumba za makazi yao pia ikumbukwe ni nyumba za makazi na kuishi pekee. Mkopo huu pia unatozwa riba ya 42% kulingana na mahitaji na mda ambao mwombaji atakuwa ameomba.</p>
+    </div>
+
+    <div class="loan">
+        <img src="biashara.jpg" alt="Mkopo wa Biashara">
+        <h2>Mkopo wa Biashara</h2>
+        <p>Huu ni mkopo maalum kwa ajili ya kukuza biashara ndogo, za kati, au kuanzisha biashara mpya. Mkopo huu unatolewa kuzingatia pia mwombaji awe na huduma nyingine inayoweza kumwingizia kipato. Mkopo huu unatolewa kwa riba ya 42% kulingana na muda ambao mwombaji ameomba.</p>
+    </div>
+
+    <div class="loan">
+        <img src="ada.jpg" alt="Mkopo wa Elimu">
+        <h2>Mkopo wa Elimu</h2>
+        <p>Mkopo huu unasaidia kugharamia ada za shule, vyuo na mahitaji mengine ya elimu na pia wanapewa wazazi na wanafunzi wa ajiliwa. Mkopo huu unatolewa kwa riba ya 42% kulingana na muda ambao mwombaji ameomba.</p>
+    </div>
+    
+    <div class="loan">
+        <img src="kilimo.jpg" alt="Mkopo wa Kilimo">
+        <h2>Mkopo wa Kilimo</h2>
+        <p>Mkopo huu wanapewa wakulima kwa ajili ya kusaidia kuendeleza shughuli zao zao za kilimo za kila siku. Mkopo huu pia unatozwa riba ya 42% kulingana na mda ambao mwombaji atakuwa ameomba.</p>
+    </div>
+
+    <div class="loan">
+        <img src="mwajiliwa2.jpg" alt="Mkopo wa Mshahara">
+        <h2>Mkopo wa Wafanyakazi</h2>
+        <p>Mkopo huu umegawanyika sehemu mbili Full guarantee na Mixed guarantee; ambapo Full guarantee ni kwamba mwajili anamfadhiri mfanyakazi wake na mixed guarantee inakuwa mwajili anamfadhiri mfanyakazi wake na dhamana inabaki kwa mwajili mwenyewe lakini dhamana inakuwa bidhaa zisizoamishika. Mkopo huu unatolewa kwa riba ya 42% kulingana na muda ambao mwombaji ameomba.</p>
+    </div>
+
+    <footer>
+        <p>Wasiliana Nasi: +255 753 751 015 AU +255 715 332 191</p>
+    </footer>
+</div>
+
+<!-- Kitufe cha kuchapisha -->
+<button class="print-btn" onclick="window.print()">Chapisha Flyer</button>
+
+</body>
+</html>
+
+
+
+
